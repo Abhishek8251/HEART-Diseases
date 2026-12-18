@@ -1,10 +1,11 @@
 import streamlit as st
 import pandas as pd
 import joblib
+import os
 
 
 # Load saved model, scaler, and expected columns
-model = joblib.load("knn_heart.pkl")
+model = joblib.load("Knn_heart.pkl")
 scaler = joblib.load("heart_scaler.pkl")
 expected_columns = joblib.load("heart_columns.pkl")
 
